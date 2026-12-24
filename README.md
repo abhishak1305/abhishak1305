@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Full+Stack+Developer+%7C+MERN+%2B+Laravel;%F0%9F%A7%A0+Problem+Solver+%7C+200%2B+DSA+Solved;%F0%9F%8F%97%EF%B8%8F+Architecting+Scalable+Web+Systems;%F0%9F%9A%80+Always+Building%2C+Always+Learning" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Full+Stack+Developer+%7C+MERN+%2B+Laravel;%F0%9F%A7%A0+Problem+Solver+%7C+300%2B+DSA+Solved;%F0%9F%8F%97%EF%B8%8F+Architecting+Scalable+Web+Systems;%F0%9F%9A%80+Always+Building%2C+Always+Learning" alt="Typing SVG" />
   </a>
 </p>
 
