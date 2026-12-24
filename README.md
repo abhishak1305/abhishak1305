@@ -51,7 +51,7 @@ int main() {
 
 - 🎓 B.Tech Computer Science & Engineering student
 - 💻 Building full-stack web applications end to end — frontend, backend, database, deployment
-- 🧠 Solved **200+ DSA problems** and still going
+- 🧠 Solved **300+ DSA problems** and still going
 - ⚡ Drawn to **scalable systems, real-time features, and clean architecture**
 - 🌱 Currently going deeper on **backend architecture & system design**
 - 🤝 Open to internships, collaborations, and interesting problems to solve
